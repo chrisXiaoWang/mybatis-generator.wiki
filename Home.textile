@@ -1,0 +1,28 @@
+Welcome to the mybatis-generator wiki!
+MyBatis Generator
+MBG代码生成器
+1. 生成
+a.与表结构匹配的Java POJO
+	一个类匹配表的主键（如果有主键）
+	一个匹配表的非主键字段的类（BLOB字段除外）
+	包含表的BLOB字段的类（如果表具有BLOB字段）
+	一个类来启动动态选择，更新和删除
+	这些类之间有一个继承关系。
+
+b.MyBatis/iBATIS兼容的SQL映射XML文件。MBG为配置中每个表上的简单CRUD函数生成SQL。
+	插
+	通过主键更新
+	通过示例更新（使用动态where子句）
+	通过主键删除
+	通过示例删除（使用动态where子句）
+	通过主键选择
+	通过示例选择（使用动态where子句）
+	以身作则
+   根据表的结构，这些语句有不同的变体
+c.适合使用上述对象的Java客户端类。
+2.使用Eclipse运行
+作为Eclipse特性运行时，生成器还可以合并Java文件并将用户修改保存到生成的Java文件中。
+3.依赖
+除了JRE之外，MBG没有任何依赖关系。还需要一个实现DatabaseMetaData接口的JDBC驱动程序，特别是getColumns和getPrimaryKeys方法。
+4.支持
+
