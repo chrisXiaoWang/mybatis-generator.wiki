@@ -1,0 +1,14 @@
+quick start
+
+1.适当地创建并填写配置文件：
+  a.一个<jdbcConnection>元素来指定如何连接到目标数据库
+  b.一个<javaModelGenerator>元素，用于为生成的Java模型对象指定目标程序包和目标项目
+  c.一个<sqlMapGenerator>元素，用于为生成的SQL映射文件指定目标包和目标项目
+  d.(可选)<javaClientGenerator>
+  e.至少有一个数据库<table>元素
+2.将文件保存在一些方便的位置:
+  如\temp\generatorConfig.xml
+3.使用如下命令从命令行运行MBG：
+  java -jar mybatis-generator-core-xxxjar -configfile \temp\generatorConfig.xml -overwrite
+  这会告诉MBG使用你的配置文件运行。它还会告诉MBG用相同的名称覆盖任何现有的Java文件。如果要保存现有的Java文件，请省略-overwrite参数。如果发生冲突，MBG将使用唯一的名称保存新生成的文件。
+4.运行MBG后，您需要创建或修改标准的MyBatis或iBATIS配置文件以使用新生成的代码
